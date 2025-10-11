@@ -1,5 +1,32 @@
 package com.paypal.service;
 
-public class UserServiceImpl {
+import java.util.*;
 
+import com.paypal.entity.User;
+import com.paypal.repository.UserRepository;
+
+public class UserServiceImpl implements UserService{
+	
+	private UserRepository userRepository;
+	
+	public UserServiceImpl(UserRepository userrepository) {this.userRepository = userRepository;}
+
+	@Override
+	public User createUser(User user) {
+		
+		return (User) userRepository.save(user);
+	}
+
+	@Override
+	public Optional<User> getUserById(Long id) {
+		// TODO Auto-generated method stub
+		return userRepository.findById(id);
+	}
+
+	@Override
+	public List<User> getAllUsers() {
+		// TODO Auto-generated method stub
+		return userRepository.findAll();
+	}
+	
 }
