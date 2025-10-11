@@ -2,14 +2,19 @@ package com.paypal.service;
 
 import java.util.*;
 
+import org.springframework.stereotype.Service;
+
 import com.paypal.entity.User;
 import com.paypal.repository.UserRepository;
 
+@Service
 public class UserServiceImpl implements UserService{
 	
 	private UserRepository userRepository;
 	
-	public UserServiceImpl(UserRepository userrepository) {this.userRepository = userRepository;}
+	public UserServiceImpl(UserRepository userRepository) {
+	    this.userRepository = userRepository;
+	}
 
 	@Override
 	public User createUser(User user) {

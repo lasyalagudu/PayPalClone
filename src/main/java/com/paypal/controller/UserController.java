@@ -15,6 +15,7 @@ import com.paypal.service.UserService;
 @RestController
 @RequestMapping("/api/users/")
 public class UserController {
+	
 	private UserService userService;
 	public UserController(UserService userService) {
 		this.userService = userService;
@@ -35,5 +36,5 @@ public class UserController {
 		return ResponseEntity.ok((User) userService.getAllUsers());
 	}
 
-
+   
 }
