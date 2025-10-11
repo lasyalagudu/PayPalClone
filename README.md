@@ -38,3 +38,6 @@ A secure and scalable backend system inspired by PayPal, built using Spring Boot
 - Protected access: All other endpoints require valid JWT
 - JWT contains user role and ID for authorization
 - Passwords are hashed using BCrypt
+
+<img width="1838" height="271" alt="Screenshot 2025-10-12 020814" src="https://github.com/user-attachments/assets/4ad9dd1e-ac0f-45c2-948e-4f02716d1bfb" />
+
